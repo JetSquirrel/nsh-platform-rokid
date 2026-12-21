@@ -31,6 +31,12 @@ nsh run --target rokid --device              # 通过 ADB 装到眼镜上并打�
 
 在应用中，平台是 `platform_name() == "rokid"`；`platform.os` 是 `"android"`。
 
+### AIUI Studio
+
+Studio 负责打包、预览和提审 AIUI 项目，但不编译 Rust。`scripts/push-aiui.sh [APP_DIR] [BRANCH]` 打包一个应用（默认
+`examples/counter`），把生成的项目（含编译好的模块）推到本仓库的一个分支（默认 `aiui`）。在 Studio 中：新建智能体 → GitHub 导入，
+选这个分支，目录填 `/`。
+
 ## 工作原理
 
 ![架构](docs/architecture.svg)

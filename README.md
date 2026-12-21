@@ -34,6 +34,12 @@ project when the AIX CLI is installed.
 
 In the app, the platform is `platform_name() == "rokid"`; `platform.os` is `"android"`.
 
+### AIUI Studio
+
+Studio packs, previews and submits AIUI projects but does not build Rust. `scripts/push-aiui.sh [APP_DIR] [BRANCH]`
+packages an app (default `examples/counter`) and pushes the project, prebuilt module included, to a branch of this
+repository (default `aiui`). In Studio: 新建智能体 → GitHub 导入, that branch, directory `/`.
+
 ## How it works
 
 ![Architecture](docs/architecture.svg)
