@@ -1,0 +1,5 @@
+{
+  "description": "Counter, a Native Shell app.",
+  "disableScroll": true,
+  "navigationBarTitleText": "Counter"
+}
