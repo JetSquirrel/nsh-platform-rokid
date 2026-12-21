@@ -1,0 +1,47 @@
+# One crate, the platform nshm: `nsh add github:<owner>/nsh-platform-rokid`
+# puts it in an app's `nsh.json`, and `nsh <command> --target rokid`
+# builds this crate's binary `nsh-platform-rokid` and runs it
+# (`nsh.json` here says `"platform": "rokid"`). Its library is the
+# backend the binary's runner links into the app's WebAssembly module.
+#
+# Derived from huacnlee/nsh-platform-miniprogram (Apache-2.0).
+[package]
+name = "nsh-platform-rokid"
+description = "A community-maintained NSH platform nshm: runs Native Shell apps on Rokid Glasses through AIUI (`--target rokid`)."
+# A literal version: `nsh` reads it from here as the nshm's version.
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+readme = "README.md"
+keywords = ["nsh", "rokid", "aiui", "wasm", "gui"]
+categories = ["gui", "wasm"]
+include = ["/src", "/runtime", "!/runtime/test", "/nsh.json", "/README.md", "/LICENSE"]
+
+[lints.rust]
+missing_docs = "warn"
+unreachable_pub = "deny"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "nsh-platform-rokid"
+path = "src/cli/main.rs"
+
+# NSH nightly: its crates from longbridge/nsh's main, which the nightly
+# `nsh` is built from. The platform follows NSH's protocol (mount items, the
+# text engine, events) as it changes there. A published crate takes them
+# from crates.io at `version` instead (Git sources aren't published).
+[dependencies]
+nsh-core = { version = "0.10", git = "https://github.com/longbridge/nsh", branch = "main" }
+nsh-engine = { version = "0.10", git = "https://github.com/longbridge/nsh", branch = "main", default-features = false }
+log = "0.4"
+serde_json = "1"
+
+# The binary's (the CLI's); the library, built for WebAssembly, needs none.
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+anyhow = "1"
+
+# Its own workspace: nsh builds the nshm in the app's `.nsh/platforms/rokid`,
+# inside the app's Cargo workspace when the app is a Rust one.
+[workspace]
