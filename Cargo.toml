@@ -33,8 +33,8 @@ path = "src/cli/main.rs"
 # text engine, events) as it changes there. A published crate takes them
 # from crates.io at `version` instead (Git sources aren't published).
 [dependencies]
-nsh-core = { version = "0.10", git = "https://github.com/longbridge/nsh", branch = "main" }
-nsh-engine = { version = "0.10", git = "https://github.com/longbridge/nsh", branch = "main", default-features = false }
+nsh-core = { version = "0.11", git = "https://github.com/longbridge/nsh", branch = "main" }
+nsh-engine = { version = "0.11", git = "https://github.com/longbridge/nsh", branch = "main", default-features = false }
 log = "0.4"
 serde_json = "1"
 

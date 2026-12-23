@@ -1793,8 +1793,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-base"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "chrono",
  "html5ever",
@@ -1826,8 +1826,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-core"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "cap-std",
  "crc32fast",
@@ -1857,8 +1857,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-engine"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "block2",
  "crossbeam-channel",
@@ -1882,8 +1882,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-gpu"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "js-sys",
  "log",
@@ -1897,8 +1897,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-macros"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "imagesize",
  "proc-macro2",
@@ -1910,8 +1910,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-platform-apple"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "block2",
  "cc",
@@ -1936,8 +1936,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-platform-linux"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "crossbeam-channel",
  "gtk4",
@@ -1955,8 +1955,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-platform-macos"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
  "block2",
  "crossbeam-channel",
@@ -1984,9 +1984,10 @@ dependencies = [
 
 [[package]]
 name = "nsh-platform-windows"
-version = "0.10.0"
-source = "git+https://github.com/longbridge/nsh?branch=main#138a434c038b0d7604eb8eaf82719aeb882629b2"
+version = "0.11.0"
+source = "git+https://github.com/longbridge/nsh?branch=main#02c8f4fbae450c705340178e1ce34e49a44961c8"
 dependencies = [
+ "cc",
  "crossbeam-channel",
  "image",
  "log",
@@ -1996,6 +1997,8 @@ dependencies = [
  "rustc-hash 2.1.3",
  "serde_json",
  "skrifa",
+ "unicode-bidi",
+ "unicode-properties",
  "url",
  "windows",
  "windows-core",
@@ -3022,9 +3025,9 @@ dependencies = [
 
 [[package]]
 name = "taffy"
-version = "0.16.1"
+version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0540afe6467b1fe9ac55f748212d517f3ae349e77c00aaafb3e57095576c2c8b"
+checksum = "53d148f24fdaab91dc43a46c92c0f7e5723ed36d5a6b1f3c7bda93203420a574"
 dependencies = [
  "serde",
  "slotmap",
